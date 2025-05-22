@@ -12,7 +12,7 @@ const projectsListData = [
     tools: ["React.js", "Tailwind", "Framer"],
     category: "Website Development",
     sourceCode: "",
-    website: "https://www.annieizmirliyan.com/",
+    website: "https://monuk52969.github.io/3D-gamings/",
     thumbnails: [annieIzmirliyanImg],
     new: true,
   },
